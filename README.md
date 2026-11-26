@@ -140,4 +140,5 @@ the model calls is not included — answers were collected via the batch APIs wh
 }
 ```
 
+<img width="2907" height="1252" alt="afbeelding" src="https://github.com/user-attachments/assets/33656777-0a75-4be1-892f-1a5e6017842e" />
 
